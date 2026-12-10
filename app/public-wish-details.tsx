@@ -5,6 +5,8 @@ import type {JourneyLanguage} from '@/lib/language';
 
 const photoAsset:Record<string,string>={
  'Awana Skyway.jpg':'awana.jpg',
+ 'Entopia by Penang Butterfly Farm.jpg':'entopia.jpg',
+ 'Penang - Idea leuconoe nectaring at Entopia - May 2024.jpg':'entopia-butterfly.jpg',
  'Genting SkyWorlds Theme Park.jpg':'skyworlds.jpg',
  'Skytropolis Indoor Theme Park.jpg':'skytropolis.jpg',
  'Hong Kong Disneyland Castle in 2024-08.jpg':'disney.jpg',
@@ -18,6 +20,7 @@ export function PublicWishDetails({title,language,t}:{title:string,language:Jour
  const summary=info?.summary?choose(info.summary):guide?t(guide[1],guide[2],guide[4]):'';
  const site=info?.website||guide?.[3];
  const bookingHint=info?.style==='walk-in'?t('Go in person; no online booking link is listed here.','可以到場；呢度冇列出網上預約。','可直接到店；此处未列出网上预约。')
+ :info?.style==='park'?t('Free public park; no booking needed.','免費公園，唔使預約。','免费公园，无需预约。')
  :info?.style==='none'?t('No reservation needed. Check the latest show time before going.','唔使預約。出發前睇當日場次。','无需预约，出发前请查看当天场次。')
  :info?.style==='tickets'?t('Check ticket options, age/height rules and opening times before paying.','買飛前先睇門票選項、年齡／身高限制同開放時間。','付款前请查看票种、年龄／身高限制和开放时间。')
  :info?.style==='branches'?t('Choose a branch first. The map shows multiple branches.','先揀分店，地圖會顯示多間。','请先选择分店，地图会显示多家门店。')
