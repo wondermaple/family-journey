@@ -39,8 +39,9 @@ export function PublicWishDetails({title,language,t}:{title:string,language:Jour
     {info?.listing&&<a href={info.listing} {...external}>{t('Venue information','商戶資料','商户资料')} ↗</a>}
     {info?.phone&&<a href={'tel:'+info.phone}>{t('Call','打電話','打电话')} {info.phone} ↗</a>}
     {info?.gallery&&info.gallery!==site&&<a href={info.gallery} {...external}>{t('Photo gallery','相片集','照片集')} ↗</a>}
+    {info?.references?.map(([label,url])=><a key={url} href={url} {...external}>{choose(label)} ↗</a>)}
    </div>
   </div>
-  {!!info?.photos?.length&&<div><h3>{t('Photos','相片','照片')}</h3><div className="wish-photos">{info.photos.map(([file,author,alt])=>photoAsset[file]&&<figure key={file}><a href={commonsFile(file)} {...external}><img src={homePath+'wish-photos/'+photoAsset[file]} alt={choose(alt)} loading="lazy" width={720} height={425}/></a><figcaption>{author} · <a href={commonsFile(file)} {...external}>Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" {...external}>CC BY-SA 4.0</a> · {t('resized','已縮圖','已缩图')}</figcaption></figure>)}</div></div>}
+  {!!info?.photos?.length&&<div><h3>{t('Photos','相片','照片')}</h3><div className="wish-photos">{info.photos.map(([file,author,alt,license,asset])=>(asset||photoAsset[file])&&<figure key={file}><a href={commonsFile(file)} {...external}><img src={homePath+'wish-photos/'+(asset||photoAsset[file])} alt={choose(alt)} loading="lazy" width={720} height={425}/></a><figcaption>{asset&&<>{choose(alt)}<br/></>}{author} · <a href={commonsFile(file)} {...external}>Wikimedia Commons</a> · <a href={license?.url||"https://creativecommons.org/licenses/by-sa/4.0/"} {...external}>{license?.name||"CC BY-SA 4.0"}</a> · {t('resized','已縮圖','已缩图')}</figcaption></figure>)}</div></div>}
  </div>;
 }

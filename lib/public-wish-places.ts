@@ -1,11 +1,12 @@
 // Public place facts only. Do not use saved itinerary notes, dates or contacts.
-type Copy = readonly [english:string, traditional:string, simplified:string];
-type Photo = readonly [file:string, author:string, alt:Copy];
-type Venue = {
+import {cotaiVenues} from './public-wish-cotai';
+export type Copy = readonly [english:string, traditional:string, simplified:string];
+type Photo = readonly [file:string, author:string, alt:Copy, license?: {name:string;url:string}, asset?:string];
+export type Venue = {
  map?:string; address?:string; website?:string; listing?:string;
  booking?:string; phone?:string; style?:'walk-in'|'ask'|'tickets'|'none'|'fixtures'|'branches'|'park';
  photos?:readonly Photo[]; gallery?:string; summary?:Copy; secondMap?:string;
- tip?:Copy;
+ tip?:Copy; references?:readonly (readonly [Copy,string])[];
 };
 const mall='https://www.rwgenting.com/en/things-to-do/shopping/skyavenue-complex.html';
 const sky='SkyAvenue, Resorts World Genting, Genting Highlands, Pahang';
@@ -15,6 +16,7 @@ const shang='https://www.shangri-la.com/restaurants-bars/penang/rasasayangresort
 const venue=(map:string,address:string,info:Omit<Venue,'map'|'address'>={}):Venue=>({map,address,...info});
 const atSky=(name:string,unit:string,info:Omit<Venue,'map'|'address'>={}):Venue=>venue(name+' '+sky,unit+' · '+sky,info);
 const venues: Array<readonly [RegExp,Venue]> = [
+ ...cotaiVenues,
  [/^Genting · .*Loong Kee/i, venue('Loong Kee Restaurant 35 Jalan Jati 1 Gohtong Jaya Genting Highlands','35 Jalan Jati 1, Gohtong Jaya, Genting Highlands',{phone:'+60361001149'})],
  [/^Genting · .*Dragon.i/i, atSky('Dragon-i Peking Duck Restaurant','Level 1, T2-22 & 23',{listing:mall,phone:'+60361013880'})],
  [/^Genting · .*Jom Makan/i, atSky('Jom Makan SkyAvenue Level G','Level G; not Jom Makan Street Food on Level 4',{website:'https://www.gentingskyworlds.com/content/rw-genting/web/en/things-to-do/dining/jom-makan-skyavenue.html',style:'walk-in',gallery:rw+'press-room/resorts-world-genting-image-gallery/foods---beverages.html'})],
