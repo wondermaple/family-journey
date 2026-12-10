@@ -1,6 +1,7 @@
+import {journeyLocale,type JourneyLanguage} from './language';
 export const dates=Array.from({length:29},(_,i)=>new Date(Date.UTC(2027,0,23+i)).toISOString().slice(0,10));
-export function dayLabel(d:string,zh=false){return new Date(d+'T12:00:00Z').toLocaleDateString(zh?'zh-HK':'en-GB',{month:'short',day:'numeric',timeZone:'UTC'});}
-export function weekday(d:string,zh=false){return new Date(d+'T12:00:00Z').toLocaleDateString(zh?'zh-HK':'en-GB',{weekday:'short',timeZone:'UTC'});}
+export function dayLabel(d:string,locale:JourneyLanguage|boolean=false){return new Date(d+'T12:00:00Z').toLocaleDateString(journeyLocale(locale),{month:'short',day:'numeric',timeZone:'UTC'});}
+export function weekday(d:string,locale:JourneyLanguage|boolean=false){return new Date(d+'T12:00:00Z').toLocaleDateString(journeyLocale(locale),{weekday:'short',timeZone:'UTC'});}
 export function stayFor(data:any,date:string){return data.stays.find((s:any)=>!s.base&&s.start<=date&&date<s.end)||data.stays.find((s:any)=>s.base&&s.start<=date&&date<s.end);}
 export function cityFor(data:any,date:string){return stayFor(data,date)?.city||(date<'2027-01-24'||date>='2027-02-20'?'Travel':'Penang');}
 export function suggestions(data:any,w:any){return dates.filter(d=>w.region==='Hong Kong'?d>='2027-02-12'&&d<='2027-02-19':d>='2027-01-25'&&d<='2027-02-10').filter(d=>w.region==='Hong Kong'||cityFor(data,d)==='Penang').sort((a,b)=>a===w.preferred?-1:b===w.preferred?1:a.localeCompare(b)).slice(0,7);}

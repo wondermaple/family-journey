@@ -37,5 +37,47 @@ const guides: Guide[] = [
   [/^Genting · .*Highland Heroes/i, 'Character photos in the SkyWorlds Hotel lobby; not an outdoor park ride. Check the day’s appearance times.', '喺 SkyWorlds 酒店大堂同公仔影相，唔係戶外樂園機動遊戲。去之前查當日出場時間。', 'https://www.rwgenting.com/en/entertainment/gentings-highland-heroes.html'],
 ];
 
-export const publicWishGuide = (title: unknown) =>
-  typeof title === 'string' ? guides.find(([match]) => match.test(title)) : undefined;
+// The same venues, with Mandarin wording rather than Cantonese transliteration.
+const simplifiedNotes = [
+ '梧桐再也的中餐馆，适合点菜分享。推荐河虾面和炸肉；人数较多可先问有没有一张大圆桌。',
+ 'SkyAvenue 的中餐馆。北京烤鸭、小笼包和面食都方便分享；如需大桌，建议先问能否预留。',
+ 'SkyAvenue G 层美食广场。赶时间或口味不同时很方便；人多可考虑分坐邻桌。',
+ 'SkyAvenue 的马来西亚家常菜，饭、面和小菜选择多，适合在商场里用餐。',
+ '适合多人一起吃火锅。可先问有没有大桌，带幼童时留意热汤和炉具。',
+ '有拉面、日式炸猪排和盖饭，适合想吃简单主食的小朋友。',
+ 'First World Plaza 的海鲜餐厅，适合点菜分享。点海鲜前先问时价和大桌安排。',
+ '梧桐再也的中餐馆，适合点菜分享。开车上下山时顺路，比特意从山顶下来方便。',
+ 'Resorts World Genting 的现代亚洲菜。可以先看菜单，再问大桌和儿童座位。',
+ '英式炸鱼薯条，也有常见配菜，适合换换口味。',
+ '面食和粤菜，适合在商场里快速吃一餐。高峰时段可问有没有相邻的桌位。',
+ '乔治市的娘惹菜，适合点几道菜分享。留意新址在 Jalan Kedah；多人用餐可先问大桌。',
+ '粤式宴席餐厅，适合安排一顿慢慢吃的家庭聚餐。可先问大圆桌和是否需要提前订菜。',
+ '乔治市人气中餐馆，双烤猪肉是招牌之一。想坐同一桌，建议早点到。',
+ '适合想品尝特色娘惹菜的一餐。多人去之前先问座位、订金和取消规则。',
+ 'Gurney Drive 的鲜活海鲜，适合多人分享。点菜前先问时价和有没有大桌。',
+ '槟城扁担饭和咖喱。不想吃辣可以问有没有温和的口味；高峰时段多人可能需要分桌。',
+ '乔治市的传统点心，适合早餐或早一点的午餐；繁忙时段建议预留排队时间。',
+ '提供咖啡和简餐。人数较多时建议先问座位，不要默认能坐在一起。',
+ 'Shangri-La Rasa Sayang 酒店自助餐，适合口味各异的一群人。提前查用餐时段和儿童价格。',
+ 'Batu Ferringhi 的休闲餐馆，菜式多。餐厅在楼上，带婴儿车可先问是否方便进出。',
+ '适合多人分享的中式海鲜。可以先看姜鸡和大河虾，再问有没有大圆桌。',
+ '适合早餐吃点心，不建议太晚去。出发前确认休息日和营业时间。',
+ '芽菜鸡可配饭或面。现址在 29–31 Jalan Yau Tet Shin，旧页面可能仍显示其他门牌。',
+ 'SkyAvenue 室内游乐场。设四岁以下幼儿区，需家长陪同，也有大童游乐区。大人和小朋友都要穿袜子。',
+ 'AK Antara Signature Mall 的室内游乐场和游戏机，下雨天可作为备选。购票前确认袜子和家长陪同规则。',
+ '可以按项目尝试室内游乐设施，不必先买全天票。小火车、Royal Carousel 和 Balloon Race 最低身高为 80 厘米，另有陪同要求。',
+ 'SkyAvenue 中庭的免费室内灯光音乐表演。到场后查看当天场次，适合在两个活动之间顺路看看。',
+ '搭乘 Premium Outlets 缆车才能在清水岩下车。保留车票二维码以便继续行程；按官方规则，身高不足 90 厘米的儿童免费。',
+ '位于半山，适合上下山时顺路看看蝴蝶和昆虫。官网列明两岁及以下免费。',
+ '室内机械恐龙展，适合喜欢恐龙的孩子。音效和大型模型可能会吓到幼儿。',
+ '户外主题乐园，购票前先查天气、开放日和身高限制。Blue Sky Carousel 和 Bigweld’s Zeppelins 最低身高为 80 厘米。',
+ '在 SkyWorlds 酒店大堂与吉祥物合影，不是户外乐园游乐项目。出发前查看当天出场时间。',
+] as const;
+
+export const publicWishGuide = (title: unknown) => {
+  if (typeof title !== 'string') return;
+  const i=guides.findIndex(([match])=>match.test(title));
+  if (i<0) return;
+  const [match,english,traditional,url]=guides[i];
+  return [match,english,traditional,url,simplifiedNotes[i]] as const;
+};

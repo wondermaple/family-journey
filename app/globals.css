@@ -65,3 +65,7 @@
  .modal:has(.wishlist-date-grid){max-height:calc(100dvh - env(safe-area-inset-top,0px) - 12px);padding:24px 18px calc(26px + env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:420px){.modal .fields{grid-template-columns:minmax(0,1fr)!important}}
+
+/* Native three-language picker is keyboard and touch accessible. */
+.language-select{max-width:116px;min-height:36px;padding-inline:9px;font-size:12px}
+@media(max-width:420px){.language-select{max-width:96px;padding-inline:6px}}
