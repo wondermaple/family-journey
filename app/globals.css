@@ -69,3 +69,16 @@
 /* Native three-language picker is keyboard and touch accessible. */
 .language-select{max-width:116px;min-height:36px;padding-inline:9px;font-size:12px}
 @media(max-width:420px){.language-select{max-width:96px;padding-inline:6px}}
+
+/* A separate read-only venue guide; links never edit the itinerary. */
+.wish-guide{display:grid;gap:13px;margin:16px 0}
+.wish-guide>div{border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.wish-guide h3{font-size:16px;margin:0 0 5px}
+.wish-guide p{margin:0 0 6px;overflow-wrap:anywhere}
+.wish-guide p:last-child{margin-bottom:0}
+.wish-guide-links{display:flex;flex-wrap:wrap;gap:7px}
+.wish-guide-links a{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:6px 9px;color:var(--green);text-decoration:underline;min-height:37px}
+.wish-photos{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr))}
+.wish-photos figure{margin:0}
+.wish-photos img{object-fit:contain;display:block;width:100%;height:auto;border-radius:10px;max-height:310px}
+.wish-photos figcaption{font-size:11px}
