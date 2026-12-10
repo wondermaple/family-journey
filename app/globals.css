@@ -97,3 +97,10 @@
 @media(max-width:520px){.wish-list-row{gap:5px 8px;padding:8px 10px}.wish-list-main h3{font-size:15px}.wish-list-meta{font-size:11px;gap:3px 6px}.wish-list-actions{gap:1px}.wish-list-actions button{padding-inline:5px;font-size:11px}.wish-list-actions svg{display:none}}
 @media(max-width:350px){.wish-list-row{padding-inline:7px}.wish-list-actions button{padding-inline:4px}}
 .wish-list-group{margin:0;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 14px;color:var(--green);font-size:14px;line-height:1.3}
+
+/* Region shortcuts jump to the arrival date without filtering the calendar. */
+.arrival-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.arrival-jumps button{display:inline-flex;align-items:baseline;gap:7px;min-height:44px;padding:7px 13px;background:var(--paper);border:1px solid var(--line);border-radius:10px;color:var(--green);font-size:14px;font-weight:650}
+.arrival-jumps button span{font-size:11px;font-weight:500;color:var(--muted)}
+.arrival-jumps button[aria-pressed="true"]{border-color:var(--green);background:#edf2ec}
+.arrival-jumps button:hover,.arrival-jumps button:focus-visible{border-color:var(--green)}
