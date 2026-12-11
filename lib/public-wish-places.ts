@@ -4,7 +4,7 @@ export type Copy = readonly [english:string, traditional:string, simplified:stri
 type Photo = readonly [file:string, author:string, alt:Copy, license?: {name:string;url:string}, asset?:string];
 export type Venue = {
  map?:string; address?:string; website?:string; listing?:string;
- booking?:string; phone?:string; style?:'walk-in'|'ask'|'tickets'|'none'|'fixtures'|'branches'|'park';
+ booking?:string; phone?:string; style?:'walk-in'|'ask'|'tickets'|'none'|'fixtures'|'branches'|'park'|'golf-range';
  photos?:readonly Photo[]; gallery?:string; summary?:Copy; secondMap?:string;
  tip?:Copy; references?:readonly (readonly [Copy,string])[];
 };
@@ -17,6 +17,16 @@ const venue=(map:string,address:string,info:Omit<Venue,'map'|'address'>={}):Venu
 const atSky=(name:string,unit:string,info:Omit<Venue,'map'|'address'>={}):Venue=>venue(name+' '+sky,unit+' · '+sky,info);
 const venues: Array<readonly [RegExp,Venue]> = [
  ...cotaiVenues,
+ [/^Penang Mainland · Mountain View Golf Resort/i, venue('Mountain View Golf Resort Sungai Bakap','Jalan Kelab Golf Kristal, Sungai Bakap, Seberang Perai Selatan, Penang',{
+  style:'golf-range',phone:'+6045833777',listing:'https://www.mypenang.gov.my/view_directory.php?id=YWN2TXkxbXFSZHBYS3NOVGlrTEdxdz09',
+  summary:['Driving range at the former Kristal Golf Resort, on the mainland.','威省嘅高爾夫練習場，球會舊稱 Kristal Golf Resort。','位于威省的高尔夫练习场，球会旧称 Kristal Golf Resort。'],
+  tip:['Walk-in access, range hours, ball prices and club rentals are not confirmed.','散客入場、練習場開放時間、球價同租桿未核實。','散客入场、练习场开放时间、球价和球杆租赁尚未确认。'],
+ })],
+ [/^Penang Mainland · Golf Pavilion/i, venue('Golf Pavilion Penang Golf Resort Bertam','Penang Golf Resort, Bertam, Kepala Batas, Penang',{
+  style:'golf-range',booking:'https://getswing.app/my/driving-range/8gM5XgrfyJe',
+  summary:['23 practice bays at Penang Golf Resort. Book a range bay, not a full round.','Penang Golf Resort 有 23 個練習位，唔使訂成輪波。','Penang Golf Resort 设有 23 个练习位，无需预订整轮球。'],
+  tip:['Use the booking page to check times and current fees. No bay is reserved.','可以用預約頁睇時段同當前收費，暫時未預約。','可在预订页面查看时段和当前收费，尚未预订。'],
+ })],
  [/^Genting · .*Loong Kee/i, venue('Loong Kee Restaurant 35 Jalan Jati 1 Gohtong Jaya Genting Highlands','35 Jalan Jati 1, Gohtong Jaya, Genting Highlands',{phone:'+60361001149'})],
  [/^Genting · .*Dragon.i/i, atSky('Dragon-i Peking Duck Restaurant','Level 1, T2-22 & 23',{listing:mall,phone:'+60361013880'})],
  [/^Genting · .*Jom Makan/i, atSky('Jom Makan SkyAvenue Level G','Level G; not Jom Makan Street Food on Level 4',{website:'https://www.gentingskyworlds.com/content/rw-genting/web/en/things-to-do/dining/jom-makan-skyavenue.html',style:'walk-in',gallery:rw+'press-room/resorts-world-genting-image-gallery/foods---beverages.html'})],

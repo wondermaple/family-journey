@@ -368,6 +368,22 @@
     "duration": "short"
   },
   {
+    "id": "w-penang-mountain-view-driving-range",
+    "title": "Penang Mainland · Mountain View Golf Resort Driving Range",
+    "zh": "檳城威省｜Mountain View 高爾夫練習場",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-penang-golf-pavilion-driving-range",
+    "title": "Penang Mainland · Golf Pavilion Driving Range (Bertam)",
+    "zh": "檳城威省｜Golf Pavilion 高爾夫練習場（Bertam）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
     "id": "w-cotai-manchester-united",
     "title": "Cotai · The Manchester United shop (The Londoner)",
     "zh": "澳門路氹｜曼聯專門店（倫敦人）",

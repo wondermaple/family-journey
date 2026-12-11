@@ -19,6 +19,7 @@ const groups:Record<string,[string,string,string]> = {
  'w-kids-genting-jungle-gym':['Genting with kids','雲頂親子','云顶亲子'],
  'w-kids-penang-main-kidzooona':['Penang with kids · Bukit Mertajam & nearby','檳城親子 · 大山腳及附近','槟城亲子 · 大山脚及附近'],
  'w-kids-penang-island-aquarium':['Penang with kids · Penang Island','檳城親子 · 檳城島','槟城亲子 · 槟城岛'],
+ 'w-penang-mountain-view-driving-range':['Penang Mainland · Golf driving ranges','檳城威省 · 高爾夫練習場','槟城威省 · 高尔夫练习场'],
  'w-cotai-manchester-united':['Macau · Cotai','澳門 · 路氹','澳门 · 路氹'],
 };
 type Wish=typeof publicWishes[number];
