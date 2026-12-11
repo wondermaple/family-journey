@@ -19,7 +19,8 @@ public venue titles, region and category metadata in the list. Never copy the
 live trip payload into the public repository: private itinerary, stays, names,
 meal requests, private appointments, notes and credentials do not belong here.
 For shared itinerary headlines, maintain the curated, audience-approved dates and
-plain-text summaries in `lib/public-itinerary.json`. Exclude personal names,
+plain-text summaries in `lib/public-itinerary.json` and planned public stops
+in `lib/public-day-details.ts`. Exclude personal names,
 booking references, private locations and notes, flight numbers and times.
 Rebuild and publish the updated Pages files. Visitors refresh the **same URL**
 after publication; private edits are not automatically made public.
