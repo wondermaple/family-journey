@@ -1,0 +1,450 @@
+[
+  {
+    "id": "w-disney",
+    "title": "Hong Kong Disneyland",
+    "zh": "香港迪士尼樂園",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "full"
+  },
+  {
+    "id": "4b7beb94-51c7-41ae-9346-7c66f47f41b1",
+    "title": "食南記",
+    "zh": "",
+    "region": "Hong Kong",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "950dd0ff-53ac-48b3-b348-3a75f88a295d",
+    "title": "Watch local football match",
+    "zh": "",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-food-my-genting-loong-kee",
+    "title": "Genting · Loong Kee",
+    "zh": "雲頂｜龍記菜館（Gohtong Jaya）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-dragon-i",
+    "title": "Genting · Dragon-i Peking Duck",
+    "zh": "雲頂｜籠的傳人北京烤鴨（SkyAvenue）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-jom-makan",
+    "title": "Genting · Jom Makan SkyAvenue",
+    "zh": "雲頂｜Jom Makan SkyAvenue（G 層）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-grandmamas",
+    "title": "Genting · Grandmama’s",
+    "zh": "雲頂｜Grandmama’s（SkyAvenue）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-beauty-pot",
+    "title": "Genting · Beauty in The Pot",
+    "zh": "雲頂｜美滋鍋（SkyAvenue）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-tampopo",
+    "title": "Genting · Tampopo",
+    "zh": "雲頂｜Tampopo 日式拉麵（SkyAvenue）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-steam-era",
+    "title": "Genting · Steam Era Seafood",
+    "zh": "雲頂｜蒸時代海鮮（First World Plaza）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-chuan-kie",
+    "title": "Genting · Chuan Kie",
+    "zh": "雲頂｜Chuan Kie（梧桐再也）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-fuhu",
+    "title": "Genting · FUHU",
+    "zh": "雲頂｜FUHU（SkyAvenue／SkyWorlds 一帶）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-laughing-fish",
+    "title": "Genting · The Laughing Fish",
+    "zh": "雲頂｜The Laughing Fish by Harry Ramsden",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-genting-canton-paradise",
+    "title": "Genting · LeNu & Canton Paradise",
+    "zh": "雲頂｜LeNu & Canton Paradise 粥麵（SkyAvenue）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-ivy-nyonya",
+    "title": "Penang · Ivy’s Nyonya Cuisine",
+    "zh": "檳城｜Ivy’s 娘惹菜（George Town）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-maple-palace",
+    "title": "Penang · Maple Palace",
+    "zh": "檳城｜Maple Palace 美食之家（George Town）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-tek-sen",
+    "title": "Penang · Tek Sen",
+    "zh": "檳城｜德盛飯店（George Town）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-auntie-gaik-lean",
+    "title": "Penang · Auntie Gaik Lean",
+    "zh": "檳城｜Auntie Gaik Lean’s Old School Eatery",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-bali-hai",
+    "title": "Penang · Bali Hai Seafood Market",
+    "zh": "檳城｜Bali Hai 海鮮市場（Gurney Drive）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-hameediyah",
+    "title": "Penang · Hameediyah",
+    "zh": "檳城｜Hameediyah 扁擔飯（Campbell Street）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-tai-tong",
+    "title": "Penang · Tai Tong Dim Sum",
+    "zh": "檳城｜大東酒樓（George Town）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-mews",
+    "title": "Penang · Mews Café",
+    "zh": "檳城｜Mews Café（Muntri Mews）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-spice-market",
+    "title": "Penang · Spice Market Café",
+    "zh": "檳城｜Spice Market Café（Batu Ferringhi）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-penang-andrews-kampung",
+    "title": "Penang · Andrew’s Kampung",
+    "zh": "檳城｜Andrew’s Kampung（Batu Ferringhi）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-ipoh-pusing-public",
+    "title": "Ipoh · Pusing Public Seafood",
+    "zh": "怡保｜布先民眾海鮮酒家",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-ipoh-foh-san",
+    "title": "Ipoh · Foh San Dim Sum",
+    "zh": "怡保｜富山茶樓",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-food-my-ipoh-lou-wong",
+    "title": "Ipoh · Lou Wong Bean Sprout Chicken",
+    "zh": "怡保｜老黃芽菜雞（新址）",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-genting-jungle-gym",
+    "title": "Genting · Jungle Gym (SkyAvenue)",
+    "zh": "雲頂親子｜Jungle Gym 室內遊樂場",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-genting-sky-paradise",
+    "title": "Genting · Sky Paradise (AK Antara)",
+    "zh": "雲頂親子｜Sky Paradise 室內遊樂場",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-genting-skytropolis",
+    "title": "Genting · Skytropolis Indoor Theme Park",
+    "zh": "雲頂親子｜Skytropolis 室內樂園（逐項買）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-genting-skysymphony",
+    "title": "Genting · SkySymphony Light and Sound Show",
+    "zh": "雲頂親子｜SkySymphony 免費燈光秀",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-genting-cable-car-chin-swee",
+    "title": "Genting · Awana cable car and Chin Swee stop",
+    "zh": "雲頂親子｜坐纜車＋清水岩廟",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-genting-happy-bee",
+    "title": "Genting · Happy Bee Farm & Butterfly Wonderland",
+    "zh": "雲頂親子｜Happy Bee Farm 蝴蝶園",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-genting-jurassic-research",
+    "title": "Genting · Jurassic Research Center",
+    "zh": "雲頂親子｜Jurassic Research Center 恐龍館",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-genting-skyworlds",
+    "title": "Genting · Genting SkyWorlds Outdoor Theme Park",
+    "zh": "雲頂親子｜Genting SkyWorlds 戶外樂園",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-genting-highland-heroes",
+    "title": "Genting · Highland Heroes Meet & Greet",
+    "zh": "雲頂親子｜Highland Heroes 卡通角色見面",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-main-kidzooona",
+    "title": "Penang Kids · Kidzooona (AEON Bukit Mertajam)",
+    "zh": "檳城親子｜Kidzooona 室內遊樂場（Alma 大山腳）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-main-babyland",
+    "title": "Penang Kids · A+GO Babyland (Sunway Carnival)",
+    "zh": "檳城親子｜A+GO Babyland 室內遊樂場（詩布朗再也）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-penang-main-upcycle",
+    "title": "Penang Kids · Upcycle Park (Bandar Perda)",
+    "zh": "檳城親子｜Upcycle Park 回收主題公園（大山腳）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-main-bird-park",
+    "title": "Penang Kids · Penang Bird Park (Seberang Jaya)",
+    "zh": "檳城親子｜檳城雀鳥公園（詩布朗再也）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-penang-main-mini-zoo",
+    "title": "Penang Kids · Auto City Mini Zoo (Juru)",
+    "zh": "檳城親子｜Auto City 迷你動物園（柔府）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-island-aquarium",
+    "title": "Penang Kids · TOP Boutique Aquarium (KOMTAR)",
+    "zh": "檳城親子｜The TOP 水族館（喬治市）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-island-entopia",
+    "title": "Penang Kids · Entopia Butterfly Farm (Teluk Bahang)",
+    "zh": "檳城親子｜Entopia 蝴蝶公園（直落巴巷）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-penang-island-adventure-zone",
+    "title": "Penang Kids · Adventure Zone (Golden Sands)",
+    "zh": "檳城親子｜Adventure Zone 室內遊樂場（峇都丁宜）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half"
+  },
+  {
+    "id": "w-kids-penang-island-elemen",
+    "title": "Penang Kids · ELEMEN Interactive Exhibition (Gelugor)",
+    "zh": "檳城親子｜ELEMEN 互動光影展（牛汝莪）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-kids-penang-island-youth-park",
+    "title": "Penang Kids · Penang City Park / Youth Park (George Town)",
+    "zh": "檳城親子｜檳城市立公園／青年公園（喬治市）",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-manchester-united",
+    "title": "Cotai · The Manchester United shop (The Londoner)",
+    "zh": "澳門路氹｜曼聯專門店（倫敦人）",
+    "region": "Hong Kong",
+    "kind": "shopping",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-spotlight",
+    "title": "Cotai · Spotlight lunch buffet (Studio City)",
+    "zh": "澳門路氹｜星滙自助午餐（新濠影滙）",
+    "region": "Hong Kong",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-grand-buffet",
+    "title": "Cotai · The Grand Buffet lunch (Grand Lisboa Palace)",
+    "zh": "澳門路氹｜自助山午餐（上葡京，後備）",
+    "region": "Hong Kong",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-cheesecake-factory",
+    "title": "Cotai · The Cheesecake Factory (The Londoner)",
+    "zh": "澳門路氹｜Cheesecake Factory（倫敦人，非自助後備）",
+    "region": "Hong Kong",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-grand-canal",
+    "title": "Cotai · Indoor Grand Canal and gondolas (The Venetian)",
+    "zh": "澳門路氹｜室內大運河及貢多拉（威尼斯人）",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-qube",
+    "title": "Cotai · Qube indoor play (The Venetian)",
+    "zh": "澳門路氹｜Q 立方室內遊樂場（威尼斯人）",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-qube-kingdom",
+    "title": "Cotai · Qube Kingdom (The Parisian)",
+    "zh": "澳門路氹｜Q 立方王國（巴黎人）",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-teamlab",
+    "title": "Cotai · teamLab SuperNature (The Venetian)",
+    "zh": "澳門路氹｜teamLab 超自然空間（威尼斯人）",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-londoner-photo",
+    "title": "Cotai · Crystal Palace and 1966 bus (The Londoner)",
+    "zh": "澳門路氹｜水晶金殿及紅色雙層巴士（倫敦人）",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-cotai-galaxy-diamond",
+    "title": "Cotai · Galaxy Diamond Show",
+    "zh": "澳門路氹｜銀河鑽石匯演",
+    "region": "Hong Kong",
+    "kind": "outing",
+    "duration": "short"
+  }
+]
