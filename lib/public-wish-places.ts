@@ -3,8 +3,8 @@ import {cotaiVenues} from './public-wish-cotai';
 export type Copy = readonly [english:string, traditional:string, simplified:string];
 type Photo = readonly [file:string, author:string, alt:Copy, license?: {name:string;url:string}, asset?:string];
 export type Venue = {
- map?:string; address?:string; website?:string; listing?:string;
- booking?:string; phone?:string; style?:'walk-in'|'ask'|'tickets'|'none'|'fixtures'|'branches'|'park'|'golf-range';
+ map?:string; mapPlaceId?:string; address?:string; website?:string; listing?:string;
+ booking?:string; phone?:string; style?:'walk-in'|'ask'|'tickets'|'none'|'fixtures'|'branches'|'park'|'golf-range'|'reunion-buffet';
  photos?:readonly Photo[]; gallery?:string; summary?:Copy; secondMap?:string;
  tip?:Copy; references?:readonly (readonly [Copy,string])[];
 };
@@ -17,6 +17,22 @@ const venue=(map:string,address:string,info:Omit<Venue,'map'|'address'>={}):Venu
 const atSky=(name:string,unit:string,info:Omit<Venue,'map'|'address'>={}):Venue=>venue(name+' '+sky,unit+' · '+sky,info);
 const venues: Array<readonly [RegExp,Venue]> = [
  ...cotaiVenues,
+ [/^Penang Mainland · Reunion Dinner · Yakiniku Ikki/i, venue('Yakiniku Ikki Icon City','43-2 Jalan Icon City, Bukit Tengah, Bukit Mertajam, Penang',{
+  mapPlaceId:'ChIJxwivNGDHSjARs4NKzCAt_Jg',style:'reunion-buffet',phone:'+601159144889',website:'https://www.instagram.com/yakiniku.ikki/',
+  summary:['Japanese barbecue buffet with beef, prawns and scallops on selected menus. Google: 4.9.','日式燒肉任食，部分套餐有牛肉、蝦同帶子。Google 4.9 分。','日式烤肉自助，部分套餐有牛肉、虾和带子。Google 评分 4.9。'],
+  tip:['Reported dinner price from around RM108++ per adult. Not a confirmed festive price.','食客報過晚市成人約 RM108++ 起；唔係已核實嘅節日價。','有食客报告晚餐成人约 RM108++ 起；并非已核实的节日价格。'],
+  references:[[['Buffet price reference','任食價錢參考','自助价格参考'],'https://wanderlog.com/tl/place/details/10917228/yakiniku-ikki-%E4%B8%80%E5%AC%89']],
+ })],
+ [/^Penang Mainland · Reunion Dinner · Samurai Yakiniku/i, venue('Samurai Yakiniku Seberang Jaya','45-G, Jalan Todak 6, Sunway Perdana, Seberang Jaya, Penang',{
+  mapPlaceId:'ChIJXUKY8izFSjARBIYcp9DfjsQ',style:'reunion-buffet',website:'https://samuraiyakiniku.com/menu/',booking:'https://samuraiyakiniku.com/branch/',
+  summary:['Japanese grilled-meat buffet in Seberang Jaya. Google: 4.9.','日式燒肉任食，喺 Seberang Jaya。Google 4.9 分。','位于诗布朗再也的日式烤肉自助餐。Google 评分 4.9。'],
+  tip:['Regular menu: RM35 per adult for Niku, RM49 for the meat and seafood Signature buffet. Festive pricing not verified.','一般餐牌：成人 Niku RM35，肉同海鮮 Signature RM49。節日價未核實。','普通菜单：成人 Niku RM35，肉类及海鲜 Signature RM49。节日价格尚未核实。'],
+ })],
+ [/^Penang Mainland · Reunion Dinner · Shabu-Yo/i, venue('SHABU-YO Sunway Carnival','LG-05, Sunway Carnival Mall, Seberang Jaya, Penang',{
+  mapPlaceId:'ChIJcfvlPXTFSjARpxX30rWcm5o',style:'reunion-buffet',website:'https://www.sunwaycarnival.com/directory/shabu-yo',phone:'+60186605908',
+  summary:['Japanese shabu-shabu buffet with vegetables and cooked sides. In the same mall as GSC. Google: 4.7.','日式涮涮鍋任食，有菜同熟食；同 GSC 戲院喺同一個商場。Google 4.7 分。','日式涮涮锅自助餐，有蔬菜和熟食，与 GSC 影院在同一商场。Google 评分 4.7。'],
+  tip:['Budget around RM55–65++ per adult for regular dinner based on other branches. This branch and festive prices are unconfirmed.','用同品牌其他分店做預算，成人一般晚市約 RM55–65++；此分店實價同節日價未核實。','参考同品牌其他分店，成人普通晚餐约 RM55–65++；此分店实际价格及节日价尚未核实。'],
+ })],
  [/^Penang Mainland · Mountain View Golf Resort/i, venue('Mountain View Golf Resort Sungai Bakap','Jalan Kelab Golf Kristal, Sungai Bakap, Seberang Perai Selatan, Penang',{
   style:'golf-range',phone:'+6045833777',listing:'https://www.mypenang.gov.my/view_directory.php?id=YWN2TXkxbXFSZHBYS3NOVGlrTEdxdz09',
   summary:['Driving range at the former Kristal Golf Resort, on the mainland.','威省嘅高爾夫練習場，球會舊稱 Kristal Golf Resort。','位于威省的高尔夫练习场，球会旧称 Kristal Golf Resort。'],
@@ -75,5 +91,5 @@ const venues: Array<readonly [RegExp,Venue]> = [
  [/^Penang Kids · Penang City Park/i, venue('Penang City Park Youth Park Taman Bandaraya Persiaran Kuari George Town','Persiaran Kuari, George Town, Penang Island',{listing:'https://mypenang.gov.my/view_directory.php?id=K1d0RXJWdUV6c3laZ0Nxakhydk5UQT09',style:'park',summary:['A free playground and short walk. The two-year-old can play on low equipment with an adult; the five-year-old has room to run. Go early in hot weather and pick a dry day.','免費兒童遊樂場同散步位。兩歲由大人陪玩低身設施，五歲可以跑跳。天熱揀朝早，下雨就改做室內節目。','有免费的儿童游乐场和散步区。两岁可在家长陪伴下玩低矮设施，五岁也有地方跑跳。炎热天气建议早上去，雨天可改选室内活动。']})],
 ];
 export const publicWishPlace = (title:unknown) => typeof title==='string'?venues.find(([pattern])=>pattern.test(title))?.[1]:undefined;
-export const mapsURL = (place:string) => 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place);
+export const mapsURL = (place:string,placeId?:string) => 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place)+(placeId?'&query_place_id='+encodeURIComponent(placeId):'');
 export const commonsFile = (file:string) => 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replaceAll(' ','_'));

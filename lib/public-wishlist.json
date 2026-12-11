@@ -368,6 +368,30 @@
     "duration": "short"
   },
   {
+    "id": "w-penang-reunion-yakiniku-ikki",
+    "title": "Penang Mainland · Reunion Dinner · Yakiniku Ikki",
+    "zh": "檳城威省｜團年飯 · 一嬉日式燒肉",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-penang-reunion-samurai-yakiniku",
+    "title": "Penang Mainland · Reunion Dinner · Samurai Yakiniku",
+    "zh": "檳城威省｜團年飯 · Samurai 日式燒肉",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
+    "id": "w-penang-reunion-shabu-yo",
+    "title": "Penang Mainland · Reunion Dinner · Shabu-Yo Sunway Carnival",
+    "zh": "檳城威省｜團年飯 · Shabu-Yo 日式涮涮鍋",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short"
+  },
+  {
     "id": "w-penang-mountain-view-driving-range",
     "title": "Penang Mainland · Mountain View Golf Resort Driving Range",
     "zh": "檳城威省｜Mountain View 高爾夫練習場",
