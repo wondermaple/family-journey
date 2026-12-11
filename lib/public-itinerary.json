@@ -1,6 +1,7 @@
 [
   {"date":"2027-01-23","title":["Travel day","出發日","出发日"]},
   {"date":"2027-01-24","title":["Penang arrival · 11:55 am","抵達檳城 · 上午 11:55","抵达槟城 · 上午 11:55"],"summary":["Scheduled arrival: 11:55 am Penang local time.","預計上午 11:55 抵達（檳城當地時間）。","预计上午 11:55 抵达（槟城当地时间）。"]},
+  {"date":"2027-01-26","detailsKey":"penang-waterfront","title":["Noon · The Waterfront Shoppes","中午 · The Waterfront Shoppes 午餐及親子活動","中午 · The Waterfront Shoppes 午餐及亲子活动"],"summary":["Lunch at Siong Tong Gai, then the ELEMEN interactive exhibition. Timing is flexible; nothing booked.","先去上湯街食午餐，再睇 ELEMEN 互動光影展。時間可調，未訂枱、未買飛。","先去上汤街吃午餐，再看 ELEMEN 互动光影展。时间可调整，尚未订位或购票。"],"tentative":true},
   {"date":"2027-01-26","title":["Football shirt shopping","睇足球波衫","看足球球衣"],"tentative":true},
   {"date":"2027-01-27","title":["Easy Taiping day trip","太平一日遊（輕鬆版）","太平一日游（轻松版）"],"summary":["Zoo Taiping, lunch by the lake, then a short lakeside walk or the Perak Museum if it rains.","太平動物園、湖邊食午餐；好天輕鬆行一陣，落雨就去霹靂博物館。","太平动物园、湖边午餐；天气好就在湖边散步，下雨就去霹雳博物馆。"],"tentative":true},
   {"date":"2027-02-04","detailsKey":"penang-reunion-dinner","title":["7:00 pm · Penang reunion dinner","晚上 7 點 · 檳城團年飯（年廿八）","晚上 7 点 · 槟城团圆饭（腊月廿八）"],"summary":["Penang local time. Choose one of these three buffet options. Festive hours and availability are not confirmed. No table is booked.","檳城當地時間，三間任食做候選。節日營業同枱位待確認，未訂枱。","槟城当地时间，以下三家自助餐待选。节日营业和座位尚未确认，未订位。"],"tentative":true},
