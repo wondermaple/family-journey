@@ -13,8 +13,8 @@ export const publicDayDetails:Record<string,Step[]> = {
   {label:['Lunch · DoubleTap Cafe','午餐 · DoubleTap Cafe','午餐 · DoubleTap Cafe'],body:['Pick an indoor, air-conditioned table at the glasshouse café by the lake. Pasta and rice dishes are available. Food Exchange at Novotel is the backup; check lunch service.','揀太平湖旁玻璃屋嘅室內冷氣位，食意粉或飯。後備係 Novotel 嘅 Food Exchange，先睇午市供應。','在太平湖旁的玻璃屋咖啡馆选室内空调座位，有意面和米饭。备用是诺富特酒店 Food Exchange，先确认午餐供应。'],links:[map('DoubleTap Cafe Taiping'),link('Novotel dining','Novotel 餐廳','诺富特餐厅','https://all.accor.com/hotel/9233/index.en.shtml')]},
   {label:['Afternoon · Pick one easy stop','下晝 · 輕鬆揀一站','下午 · 轻松选一站'],body:['If it is dry, take a short walk in Taiping Lake Gardens. If it rains, see the animal specimens at Perak Museum. If everyone is tired, head straight back to Penang.','好天就喺太平湖行一小圈；落雨就去霹靂博物館睇動物標本。大家攰就直接返檳城。','天晴就在太平湖散步；下雨就去霹雳博物馆看动物标本。大家累了就直接回槟城。'],links:[map('Taiping Lake Gardens'),link('Perak Museum','霹靂博物館','霹雳博物馆','https://www.jmm.gov.my/en/content/perak-museum')]},
  ],
- '2027-02-12':[
-  {label:['Nam Kee','南記粉麵','南记粉面'],body:['A casual Hong Kong noodle stop. Branch and meal time are not confirmed.','去食碗港式粉麵，分店同食飯時間未定。','吃一碗港式粉面，分店和用餐时间尚未确定。'],links:[map('Nam Kee Noodles Hong Kong')]},
+ 'nam-kee':[
+  {label:['Nam Kee','南記粉麵','南记粉面'],body:['An afternoon stop for Hong Kong noodles. The branch and exact time are to be confirmed.','下晝去食碗港式粉麵，分店同確實時間未定。','下午去吃港式粉面，分店和具体时间尚未确定。'],links:[map('Nam Kee Noodles Hong Kong')]},
  ],
  '2027-02-14':[
   {label:['3:00 p.m. · Hong Kong Premier League','下晝 3 點 · 港超聯','下午 3 点 · 港超联'],body:['Wofoo Kowloon City vs Eastern at Kai Tak Youth Sports Ground, not the main stadium. HKFA lists HK$180 and HK$100; official on-sale timing and child eligibility are not confirmed.','和富九龍城對東方，場地係啟德青年運動場，唔係主場館。足總列港幣 180 同 100；正式開售時間同小童資格未確認。','和富九龙城对东方，场地是启德青年运动场，不是主场馆。足总列港币 180 和 100；正式开售时间及儿童票资格尚未确认。'],links:[link('HKFA fixture','足總賽程','足总赛程','https://www.hkfa.com/hkpl/squad?clubid=45'),map('Kai Tak Youth Sports Ground')]},
