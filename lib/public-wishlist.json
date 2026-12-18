@@ -494,5 +494,7 @@
     "region": "Hong Kong",
     "kind": "outing",
     "duration": "short"
-  }
+  },
+  {"id": "w-genting-premium-outlets", "title": "Genting · Premium Outlets", "zh": "雲頂｜名牌購物城", "region": "Malaysia", "kind": "outing", "duration": "short"},
+  {"id": "w-genting-skyavenue-shopping", "title": "Genting · SkyAvenue shopping and dining", "zh": "雲頂｜SkyAvenue 行街食飯", "region": "Malaysia", "kind": "outing", "duration": "short"}
 ]
