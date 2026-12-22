@@ -288,6 +288,87 @@
     "duration": "short"
   },
   {
+    "id": "w-adults-genting-bowl",
+    "title": "Genting for adults · Genting Bowl",
+    "zh": "雲頂成人活動｜Genting Bowl 室內保齡球",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜Genting Bowl 室内保龄球"
+  },
+  {
+    "id": "w-adults-genting-spa",
+    "title": "Genting for adults · M Spa massage",
+    "zh": "雲頂成人活動｜M Spa 按摩放鬆",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜M Spa 按摩放松"
+  },
+  {
+    "id": "w-adults-genting-tea",
+    "title": "Genting for adults · Crockfords Lounge afternoon tea",
+    "zh": "雲頂成人活動｜Crockfords Lounge 下午茶",
+    "region": "Malaysia",
+    "kind": "food",
+    "duration": "short",
+    "cn": "云顶成人活动｜Crockfords Lounge 下午茶"
+  },
+  {
+    "id": "w-adults-genting-cinema",
+    "title": "Genting for adults · Bona Cinemas",
+    "zh": "雲頂成人活動｜Bona Cinemas 電影／IMAX",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜Bona Cinemas 电影／IMAX"
+  },
+  {
+    "id": "w-adults-genting-arcade",
+    "title": "Genting for adults · Vision City arcade",
+    "zh": "雲頂成人活動｜Vision City 街機對戰",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜Vision City 街机对战"
+  },
+  {
+    "id": "w-adults-genting-eufloria",
+    "title": "Genting for adults · Eufloria Gardens & Sculpture Park",
+    "zh": "雲頂成人活動｜Eufloria 花卉玻璃屋＋雕塑公園",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜Eufloria 花卉玻璃屋＋雕塑公园"
+  },
+  {
+    "id": "w-adults-genting-trail",
+    "title": "Genting for adults · Awana Heritage Trail",
+    "zh": "雲頂成人活動｜Awana Heritage Trail 森林步道",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half",
+    "cn": "云顶成人活动｜Awana Heritage Trail 森林步道"
+  },
+  {
+    "id": "w-adults-genting-golf",
+    "title": "Genting for adults · Resorts World Awana Golf",
+    "zh": "雲頂成人活動｜Awana 山地高爾夫球場",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "half",
+    "cn": "云顶成人活动｜Awana 山地高尔夫球场"
+  },
+  {
+    "id": "w-adults-genting-shows",
+    "title": "Genting for adults · Arena of Stars live shows",
+    "zh": "雲頂成人活動｜Arena of Stars 演唱會／現場表演",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short",
+    "cn": "云顶成人活动｜Arena of Stars 演唱会／现场演出"
+  },
+  {
     "id": "w-kids-penang-main-kidzooona",
     "title": "Penang Kids · Kidzooona (AEON Bukit Mertajam)",
     "zh": "檳城親子｜Kidzooona 室內遊樂場（Alma 大山腳）",
@@ -495,6 +576,20 @@
     "kind": "outing",
     "duration": "short"
   },
-  {"id": "w-genting-premium-outlets", "title": "Genting · Premium Outlets", "zh": "雲頂｜名牌購物城", "region": "Malaysia", "kind": "outing", "duration": "short"},
-  {"id": "w-genting-skyavenue-shopping", "title": "Genting · SkyAvenue shopping and dining", "zh": "雲頂｜SkyAvenue 行街食飯", "region": "Malaysia", "kind": "outing", "duration": "short"}
+  {
+    "id": "w-genting-premium-outlets",
+    "title": "Genting · Premium Outlets",
+    "zh": "雲頂｜名牌購物城",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  },
+  {
+    "id": "w-genting-skyavenue-shopping",
+    "title": "Genting · SkyAvenue shopping and dining",
+    "zh": "雲頂｜SkyAvenue 行街食飯",
+    "region": "Malaysia",
+    "kind": "outing",
+    "duration": "short"
+  }
 ]

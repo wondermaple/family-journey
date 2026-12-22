@@ -17,6 +17,7 @@ const groups:Record<string,[string,string,string]> = {
  'w-food-my-penang-ivy-nyonya':['Penang · Dining','檳城 · 餐廳','槟城 · 餐厅'],
  'w-food-my-ipoh-pusing-public':['Ipoh · Dining','怡保 · 餐廳','怡保 · 餐厅'],
  'w-kids-genting-jungle-gym':['Genting with kids','雲頂親子','云顶亲子'],
+ 'w-adults-genting-bowl':['Genting · Things to do for adults','雲頂成人活動','云顶成人活动'],
  'w-kids-penang-main-kidzooona':['Penang with kids · Bukit Mertajam & nearby','檳城親子 · 大山腳及附近','槟城亲子 · 大山脚及附近'],
  'w-kids-penang-island-aquarium':['Penang with kids · Penang Island','檳城親子 · 檳城島','槟城亲子 · 槟城岛'],
  'w-penang-reunion-yakiniku-ikki':['Penang Mainland · Reunion dinner','檳城威省 · 團年飯','槟城威省 · 团圆饭'],
@@ -54,8 +55,8 @@ export default function PublicJourney(){
  const select=(value:'itinerary'|'wishlist')=>{setTab(value);window.location.hash=value;setQuery('');setRegion('All');};
  const regionName=(value:string)=>value==='Malaysia'?t('Malaysia','馬來西亞','马来西亚'):value==='Hong Kong'?t('Hong Kong','香港'):value==='Macau'?t('Macau · Cotai','澳門 · 路氹','澳门 · 路氹'):t('All','全部');
  const areaOf=(w:Wish)=>w.id.startsWith('w-cotai-')?'Macau':w.region;
- const filtered=publicWishes.filter(w=>(region==='All'||areaOf(w)===region)&&matches([w.title,w.zh,cn(w.zh)].join(' '),query));
- const wishName=(w:Wish)=>zh&&w.zh?cn(w.zh):w.title;
+ const filtered=publicWishes.filter(w=>(region==='All'||areaOf(w)===region)&&matches([w.title,w.zh,(('cn' in w&&w.cn)||cn(w.zh))].join(' '),query));
+ const wishName=(w:Wish)=>zh&&w.zh?(language==='zh-Hans'&&'cn' in w?w.cn:cn(w.zh)):w.title;
  const entries=sharedDates.filter(plan=>plan.date===date);
  const copy=(words:string[])=>t(words[0],words[1],words[2]);
  return <><header className="topbar"><a className="brand" href={homePath}><span className="seal">{cn('團')}<br/>{cn('圓')}</span><span><b>{cn('團圓同行')}</b><small>OUR FAMILY JOURNEY</small></span></a><div className="top-actions"><LanguagePicker value={language} change={setLanguage} label={t('Language','語言')}/><a className="family-link" href={LIVE_URL} {...ext}>{t('Family access','家人登入')}</a></div></header>
